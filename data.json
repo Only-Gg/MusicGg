@@ -1,0 +1,15 @@
+{
+  "users": {},
+  "playlists": {},
+  "statistics": {
+    "totalSongsPlayed": 0,
+    "totalPlayTime": 0,
+    "mostPlayedSongs": [],
+    "userPlayCount": {}
+  },
+  "settings": {
+    "defaultVolume": 100,
+    "autoLeaveTimeout": 300000,
+    "maxQueueSize": 50
+  }
+}

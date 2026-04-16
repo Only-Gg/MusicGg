@@ -1,0 +1,99 @@
+{
+    "version": 1,
+    "categories": [
+        {
+            "id": "music_core",
+            "label": "Music Core",
+            "icon": "Music",
+            "settings": {
+                "bot_prefix": { "label": "Bot Prefix", "type": "text", "enabled": true, "value": "!" },
+                "bot_status_type": { "label": "Bot Status Type", "type": "text", "enabled": true, "value": "LISTENING" },
+                "bot_status_text": { "label": "Bot Status Text", "type": "text", "enabled": true, "value": "Music Commands" },
+                "bot_avatar_url": { "label": "Bot Avatar URL (reference)", "type": "text", "enabled": true, "value": "" },
+                "default_volume": { "label": "Default Volume", "type": "text", "enabled": true, "value": "100" },
+                "max_queue_length": { "label": "Max Queue Length", "type": "text", "enabled": true, "value": "50" },
+                "auto_leave_timeout": { "label": "Auto Leave Timeout (seconds)", "type": "text", "enabled": true, "value": "300" },
+                "music_channel": { "label": "Default Music Channel", "type": "select_channel", "enabled": true, "value": "" }
+            }
+        },
+        {
+            "id": "spotify_integration",
+            "label": "Spotify Integration",
+            "icon": "Spotify",
+            "settings": {
+                "spotify_enabled": { "label": "Spotify Search Enabled", "type": "toggle", "enabled": true, "value": true },
+                "spotify_priority": { "label": "Spotify Search Priority", "type": "toggle", "enabled": true, "value": false },
+                "spotify_client_id": { "label": "Spotify Client ID", "type": "text", "enabled": true, "value": "" },
+                "spotify_client_secret": { "label": "Spotify Client Secret", "type": "password", "enabled": true, "value": "" }
+            }
+        },
+        {
+            "id": "youtube_integration",
+            "label": "YouTube Integration",
+            "icon": "YouTube",
+            "settings": {
+                "youtube_enabled": { "label": "YouTube Search Enabled", "type": "toggle", "enabled": true, "value": true },
+                "youtube_api_key": { "label": "YouTube API Key", "type": "password", "enabled": true, "value": "" },
+                "max_video_duration": { "label": "Max Video Duration (minutes)", "type": "text", "enabled": true, "value": "30" },
+                "min_video_duration": { "label": "Min Video Duration (minutes)", "type": "text", "enabled": true, "value": "0" },
+                "block_livestreams": { "label": "Block Livestreams", "type": "toggle", "enabled": true, "value": true }
+            }
+        },
+        {
+            "id": "music_permissions",
+            "label": "Music Permissions",
+            "icon": "Lock",
+            "settings": {
+                "dj_role": { "label": "DJ Role", "type": "select_role", "enabled": true, "value": "" },
+                "music_admin_role": { "label": "Music Admin Role", "type": "select_role", "enabled": true, "value": "" },
+                "require_voice_channel": { "label": "Require Voice Channel", "type": "toggle", "enabled": true, "value": true },
+                "allow_dj_only": { "label": "DJ Only Mode", "type": "toggle", "enabled": true, "value": false },
+                "allowed_channels": { "label": "Allowed Channels", "type": "select_channel_multi", "enabled": true, "value": [] },
+                "blocked_channels": { "label": "Blocked Channels", "type": "select_channel_multi", "enabled": true, "value": [] }
+            }
+        },
+        {
+            "id": "music_features",
+            "label": "Music Features",
+            "icon": "Settings",
+            "settings": {
+                "loop_enabled": { "label": "Loop Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "shuffle_enabled": { "label": "Shuffle Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "skip_enabled": { "label": "Skip Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "skip_votes": { "label": "Skip Votes Required", "type": "text", "enabled": true, "value": "1" },
+                "pause_enabled": { "label": "Pause Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "resume_enabled": { "label": "Resume Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "stop_enabled": { "label": "Stop Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "volume_enabled": { "label": "Volume Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "nowplaying_enabled": { "label": "Now Playing Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "queue_enabled": { "label": "Queue Command Enabled", "type": "toggle", "enabled": true, "value": true },
+                "show_thumbnails": { "label": "Show Video Thumbnails", "type": "toggle", "enabled": true, "value": true },
+                "auto_play": { "label": "Auto Play Similar Songs", "type": "toggle", "enabled": true, "value": false }
+            }
+        },
+        {
+            "id": "music_logging",
+            "label": "Music Logging",
+            "icon": "Log",
+            "settings": {
+                "log_music_actions": { "label": "Log Music Actions", "type": "toggle", "enabled": true, "value": false },
+                "log_channel": { "label": "Log Channel", "type": "select_channel", "enabled": true, "value": "" },
+                "log_song_changes": { "label": "Log Song Changes", "type": "toggle", "enabled": true, "value": false },
+                "log_user_actions": { "label": "Log User Music Actions", "type": "toggle", "enabled": true, "value": false },
+                "log_errors": { "label": "Log Music Errors", "type": "toggle", "enabled": true, "value": true }
+            }
+        },
+        {
+            "id": "music_quality",
+            "label": "Music Quality",
+            "icon": "Quality",
+            "settings": {
+                "audio_quality": { "label": "Audio Quality", "type": "select", "enabled": true, "value": "medium", "options": ["low", "medium", "high", "highest"] },
+                "ffmpeg_path": { "label": "FFmpeg Path", "type": "text", "enabled": true, "value": "ffmpeg" },
+                "seek_backwards": { "label": "Seek Backwards (seconds)", "type": "text", "enabled": true, "value": "10" },
+                "seek_forwards": { "label": "Seek Forwards (seconds)", "type": "text", "enabled": true, "value": "10" },
+                "buffer_size": { "label": "Buffer Size", "type": "text", "enabled": true, "value": "512000" }
+            }
+        }
+    ]
+}

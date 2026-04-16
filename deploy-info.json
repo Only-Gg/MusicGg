@@ -1,0 +1,69 @@
+{
+  "name": "MusicBot",
+  "type": "music",
+  "description": "Discord Music Bot with Spotify, YouTube, and Google Cloud support",
+  "version": "1.0.0",
+  "required_env_vars": {
+    "TOKEN": {
+      "label": "Discord Bot Token",
+      "type": "text",
+      "required": true,
+      "description": "Your Discord bot token from Developer Portal"
+    },
+    "SPOTIFY_CLIENT_ID": {
+      "label": "Spotify Client ID",
+      "type": "text",
+      "required": false,
+      "default": "e159e388b92a4da78365457bdbac8707",
+      "description": "Spotify application client ID for music search"
+    },
+    "SPOTIFY_CLIENT_SECRET": {
+      "label": "Spotify Client Secret",
+      "type": "password",
+      "required": false,
+      "default": "af4c5c5a1ea241c5ab708337954760fb",
+      "description": "Spotify application client secret"
+    },
+    "GOOGLE_API_KEY": {
+      "label": "YouTube API Key",
+      "type": "password",
+      "required": false,
+      "default": "AIzaSyBaclXpmX_Fc7fqraJai4VgPAAN3J2HJ6I",
+      "description": "Google API key for YouTube Data API v3"
+    }
+  },
+  "features": [
+    "YouTube music streaming",
+    "Spotify integration",
+    "24/7 voice channel support",
+    "Dashboard configuration",
+    "Queue management",
+    "Volume control",
+    "Loop mode",
+    "DJ role system"
+  ],
+  "intents": [
+    "Guilds",
+    "GuildMembers", 
+    "GuildMessages",
+    "MessageContent",
+    "GuildVoiceStates"
+  ],
+  "permissions": [
+    "CONNECT",
+    "SPEAK",
+    "VIEW_CHANNEL",
+    "SEND_MESSAGES",
+    "EMBED_LINKS",
+    "MANAGE_CHANNELS"
+  ],
+  "dashboard_categories": [
+    "music_core",
+    "spotify_integration", 
+    "youtube_integration",
+    "music_permissions",
+    "music_features",
+    "music_logging",
+    "music_quality"
+  ]
+}
